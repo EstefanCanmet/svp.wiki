@@ -1,6 +1,7 @@
 Open SVP
 
 # Installation
+In order to run Open SVP it requires two software :
 * Python 2.7 
 * Git
 
